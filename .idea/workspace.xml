@@ -6,6 +6,9 @@
   <component name="ChangeListManager">
     <list default="true" id="6c0ca10e-c51b-41e1-8f36-3599432267a7" name="Changes" comment="updated">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lore/app/challenges/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/lore/app/challenges/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lore/app/knowledge/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/lore/app/knowledge/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lore/components/layout/Sidebar.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/lore/components/layout/Sidebar.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,22 +45,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_MARK_IGNORED_FILES_AS_EXCLUDED": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
-    "ts.external.directory.path": "/home/jasmina/Downloads/Lore/lore/node_modules/typescript/lib",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_MARK_IGNORED_FILES_AS_EXCLUDED&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/home/jasmina/Downloads/Lore/lore/node_modules/typescript/lib&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -85,7 +88,8 @@
       <workItem from="1779601595622" duration="2640000" />
       <workItem from="1779604482265" duration="975000" />
       <workItem from="1779605507324" duration="716000" />
-      <workItem from="1779606501529" duration="201000" />
+      <workItem from="1779606501529" duration="1468000" />
+      <workItem from="1779610469250" duration="1298000" />
     </task>
     <task id="LOCAL-00001" summary="updated">
       <option name="closed" value="true" />

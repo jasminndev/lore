@@ -27,7 +27,6 @@ const INTERN_NAV = [
     { href: "/plan",       icon: Map,             label: "My learning plan" },
   ]},
   { label: "Company", items: [
-    { href: "/knowledge",  icon: BookOpen, label: "Knowledge base" },
     { href: "/challenges", icon: Sword,   label: "Challenges", badge: 1 },
   ]},
 ];
@@ -35,7 +34,6 @@ const INTERN_NAV = [
 const SENIOR_NAV = [
   { label: "Overview", items: [
     { href: "/senior-dashboard", icon: BarChart3,       label: "Intern intelligence" },
-    { href: "/incidents",        icon: Flame,           label: "Incident library" },
     { href: "/knowledge",        icon: BookOpen,        label: "Knowledge base" },
   ]},
   { label: "Program", items: [
